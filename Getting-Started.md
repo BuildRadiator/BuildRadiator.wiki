@@ -1,3 +1,5 @@
+The advice here is for radiators to be hosted on buildradiator.org, but will also work for your own instance, just change the domain in the commands below.
+
 # Creating Radiators
 
 ```
