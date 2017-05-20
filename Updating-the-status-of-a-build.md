@@ -1,30 +1,31 @@
 # In lieu of a plugin for your build technology
  
-For all of the above, steps can have spaces in their name and be any case (as long as you're consistent). 
- 
-## Build  has started
+## A build has started
   
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' http://<domain and port>/r/<radiatorCode>/startStep
+$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' \
+    http://buildradiator.org/r/<radiatorCode>/startStep
 ```
 ^ The build implicitly starts too
  
-## Step has passed
+## A build step has passed
  
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' http://<domain and port>/r/<radiatorCode>/stepPassed
+$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' \
+    http://buildradiator.org/r/<radiatorCode>/stepPassed
 ```
 
-## Step has failed
+## A build step has failed
  
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' http://<domain and port>/r/<radiatorCode>/stepFailed
+$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' \
+    http://buildradiator.org/r/<radiatorCode>/stepFailed
 ```
 
-## Build has been cancelled
+## A build has been cancelled
  
 ```
-$ curl -X POST -F 'build=<build num>' http://<domain and port>/r/<radiatorCode>/buildCancelled
+$ curl -X POST -F 'build=<build num>' http://buildradiator.org/r/<radiatorCode>/buildCancelled
 ```
 
 # Maven Plugin
