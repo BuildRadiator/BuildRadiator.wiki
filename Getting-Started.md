@@ -1,7 +1,8 @@
 # Creating Radiators
 
 ```
-$ curl -X POST -F 'stepNames=<FirstStep>,<SecondStep>,<etc>' http://buildradiator.org/r/create
+$ curl -X POST -F 'stepNames=<FirstStep>,<SecondStep>,<etc>' \
+    http://buildradiator.org/r/create
 ```
 Look at the response that comes back and note the 'radiator code' (code). It will be something like `dca82kmq5m7skgt8ad`.
 
@@ -9,5 +10,8 @@ If you know all your [egress](https://en.wikipedia.org/wiki/Egress_filtering) IP
 addresses, then add one more param:
 
 ```
-$ curl -X POST -F 'stepNames=<FirstStep>,<SecondStep>,<etc>' -F 'ips=111.222.111.222,123.123.123.123' http://<domain and port>/r/create
+$ curl -X POST -F 'stepNames=<FirstStep>,<SecondStep>,<etc>' \
+    -F 'ips=111.222.111.222,123.123.123.123' http://buildradiator.org/r/create
 ```
+
+Note: For all of the above, steps can have spaces in their name and be any case (as long as you're consistent) in using that in the update cycle, it will all work. 
