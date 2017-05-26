@@ -1,5 +1,5 @@
-Step names on the buildradiator.org server can be short if you prefer to to obfuscate
-them to some degree.  For example you could have '1' for Compile and '2' for Unit Tests.
+Step names on the buildradiator.org server can be short if you prefer to obfuscate
+them to some degree.  For example, you could have '1' for Compile and '2' for Unit Tests.
 
 As you post step updates from your CI infrastructure, you would specify '1', but in
 the buildradiator.org UI you could decode that to Compile.  All of this is achieved
@@ -12,3 +12,8 @@ e.g.
 
 The steps: 1 is Compile, 2 is Unit Test, and 3 is Zip. 1, 2 and 3 could have been
 C, UT and Z. It is up to you how obscure you want to make it.
+
+Or if you want to be less cryptic on the wire:
+
+`http://buildradiator.org/r#sadfasdfasdfasdf/Page_Tile/C/Compile/UT/Unit_Tests/Z/Zip`
+
