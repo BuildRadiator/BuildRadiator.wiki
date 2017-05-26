@@ -9,27 +9,27 @@ Note: The secret should not be checked into source-control. Jenkins users read a
 ## A build has started
   
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' -F 'secret=<secret>' \
+$ curl -X POST -F 'build=<build id>' -F 'step=<step name>' -F 'secret=<secret>' \
     http://buildradiator.org/r/<radiatorCode>/startStep
 ```
  
 ## A build step has passed
  
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' -F 'secret=<secret>' \
+$ curl -X POST -F 'build=<build id>' -F 'step=<step name>' -F 'secret=<secret>' \
     http://buildradiator.org/r/<radiatorCode>/stepPassed
 ```
 
 ## A build step has failed
  
 ```
-$ curl -X POST -F 'build=<build num>' -F 'step=<step name>' -F 'secret=<secret>' \
+$ curl -X POST -F 'build=<build id>' -F 'step=<step name>' -F 'secret=<secret>' \
     http://buildradiator.org/r/<radiatorCode>/stepFailed
 ```
 
 ## A build has been cancelled
  
 ```
-$ curl -X POST -F 'build=<build num>' -F 'secret=<secret>' \
+$ curl -X POST -F 'build=<build id>' -F 'secret=<secret>' \
     http://buildradiator.org/r/<radiatorCode>/buildCancelled
 ```
