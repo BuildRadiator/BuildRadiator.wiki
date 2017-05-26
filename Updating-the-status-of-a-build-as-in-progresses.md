@@ -12,7 +12,6 @@ Note: The secret should not be checked into source-control. Jenkins users read a
 $ curl -X POST -F 'build=<build num>' -F 'step=<step name>' -F 'secret=<secret>' \
     http://buildradiator.org/r/<radiatorCode>/startStep
 ```
-^ The build implicitly starts too
  
 ## A build step has passed
  
