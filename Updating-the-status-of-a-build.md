@@ -1,3 +1,9 @@
+# Plugins
+
+## Maven
+
+[Build Radiator Event Spy](https://github.com/BuildRadiator/BuildRadiatorEventSpy) is an extension to Java's Maven build technology that will update `buildradiator.org` for the steps of a build, except build cancellation.
+
 # In lieu of a plugin for your build technology
  
 ## A build has started
@@ -27,8 +33,3 @@ $ curl -X POST -F 'build=<build num>' -F 'step=<step name>' \
 ```
 $ curl -X POST -F 'build=<build num>' http://buildradiator.org/r/<radiatorCode>/buildCancelled
 ```
-
-# Maven Plugin
-
-TODO - something in the style of https://github.com/takari/maven-profiler
-
