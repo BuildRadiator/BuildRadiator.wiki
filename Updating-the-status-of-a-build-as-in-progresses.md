@@ -20,6 +20,13 @@ $ curl -X POST -F 'build=<build id>' -F 'step=<step name>' -F 'secret=<secret>' 
     http://buildradiator.org/r/<radiatorCode>/stepPassed
 ```
 
+## A build step has passed and another has started (single operation)
+ 
+```
+$ curl -X POST -F 'build=<build id>' -F 'pStep=<previous step name>' -F 'step=<step name>' -F 'secret=<secret>' \
+    http://buildradiator.org/r/<radiatorCode>/stepPassedAndStartStep
+```
+
 ## A build step has failed
  
 ```
