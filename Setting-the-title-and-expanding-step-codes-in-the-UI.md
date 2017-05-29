@@ -39,6 +39,6 @@ C, UT and Z. It is up to you how obscure you want to make it.
 
 There is also room for fun here:
 
-https://buildradiator.org/r#ueeusvcipmtsb755uq/Example_Build_Radiator/c/Sausage/u/Fried_Eggs/i/Toast/f/Beans/p/Ketchup
+https://buildradiator.org/r#ueeusvcipmtsb755uq/Breakfasts_I_Have_Consumed_One_Ingredient_At_A_Time/c/Sausage/u/Fried_Eggs/i/Toast/f/Beans/p/Ketchup
 
 Note too that in the UI, underscore `_` gets changed to a space.
