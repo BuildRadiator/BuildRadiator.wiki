@@ -6,4 +6,4 @@ are not sent to the web server when the page is loaded via HTTP's GET.
 
 The title of the radiator is to the right of the radiator code, separated by a / char:
 
-`http://buildradiator.org/r#sadfasdfasdfasdf/Name_This_Whatever_you_like`
+![](https://cloud.githubusercontent.com/assets/82182/26556647/c30f1d60-4469-11e7-8aeb-0d7a906213c9.png)
