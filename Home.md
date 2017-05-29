@@ -2,4 +2,6 @@ Using 'Build Radiator' requires you to first [create a radiator](Creating-a-radi
 
 Next you have to configure your CI so that [build status changes can be pushed published](Updating-build-step-changes-from-CI) (to `BuildRadiator.org`).
 
+Then you will want to view that radiator in a browser. Construct the URL by hand 'https://BuildRadiator.org/r#' + the radiator code from the create step + "/" + A_title_to_show_above_the_builds 
+
 
