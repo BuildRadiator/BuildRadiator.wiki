@@ -1,8 +1,4 @@
-# Plugins
-
-[Build Radiator Event Spy](https://github.com/BuildRadiator/BuildRadiatorEventSpy) is an extension to Java's **Maven** build technology that will update `buildradiator.org` for the steps of a build, except build cancellation.
-
-# In lieu of a plugin for your build technology
+# In lieu of a plugin/extension for your build technology
  
 Note: The secret should not be checked into source-control. Jenkins users read about [Injecting Secrets into Jenkins Build Jobs](https://support.cloudbees.com/hc/en-us/articles/203802500-Injecting-Secrets-into-Jenkins-Build-Jobs).
 
