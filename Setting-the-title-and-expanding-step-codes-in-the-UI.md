@@ -35,7 +35,7 @@ e.g. http://buildradiator.org/r#sadfasdfasdfasdf/Page_Title/1/Compile/2/Unit_Tes
 The steps: 1 is Compile, 2 is Unit Test, and 3 is Zip. 1, 2 and 3 could have been
 C, U and Z, if you had created the radiator that way. It is up to you how obscure you want to make it.
 
-![](https://cloud.githubusercontent.com/assets/82182/26558754/25928418-4479-11e7-8bbd-2970dddde4da.png)
+![](https://cloud.githubusercontent.com/assets/82182/26558829/ab05a62a-4479-11e7-9076-a3d466f92a20.png)
 
 There is also room for fun here:
 
