@@ -32,13 +32,13 @@ is not sent to the web server when the page is loaded via HTTP's GET.
 
 e.g.
 
-`http://buildradiator.org/r#sadfasdfasdfasdf/Page_Tile/1/Compile/2/Unit_Tests/3/Zip`
+http://buildradiator.org/r#sadfasdfasdfasdf/Page_Title/1/Compile/2/Unit_Tests/3/Zip
 
 The steps: 1 is Compile, 2 is Unit Test, and 3 is Zip. 1, 2 and 3 could have been
 C, UT and Z. It is up to you how obscure you want to make it.
 
-Or if you want to be less cryptic on the wire:
+There is also room for fun here:
 
-`http://buildradiator.org/r#sadfasdfasdfasdf/Page_Tile/C/Compile/UT/Unit_Tests/Z/Zip`
+https://buildradiator.org/r#ueeusvcipmtsb755uq/Example_Build_Radiator/c/Sausage/u/Fried_Eggs/i/Toast/f/Beans/p/Ketchup
 
 Note too that in the UI, underscore `_` gets changed to a space.
