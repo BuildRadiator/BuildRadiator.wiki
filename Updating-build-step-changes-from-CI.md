@@ -1,6 +1,6 @@
 ## Without a plugin/extension for a specific build technology
 
-Manual setup: [here](//github.com/BuildRadiator/BuildRadiator/wiki/Updating-the-status-of-a-build-as-in-progresses)
+Manual setup: [here](//github.com/BuildRadiator/BuildRadiator/wiki/Manually-updating-build-step-changes-from-CI)
 
 ## Plugins/Extension for  specific build technologies
 
