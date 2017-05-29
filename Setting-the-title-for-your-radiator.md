@@ -10,7 +10,7 @@ The title of the radiator is to the right of the radiator code, separated by a /
 
 ![](https://cloud.githubusercontent.com/assets/82182/26556647/c30f1d60-4469-11e7-8aeb-0d7a906213c9.png)
 
-# Expanding Step Codes
+# Expanding step codes
 
 Step names on the buildradiator.org server can be short if you prefer to obfuscate
 them to some degree.  For example, you could have '1' for 'Compile' and '2' for 'Unit Tests'.
