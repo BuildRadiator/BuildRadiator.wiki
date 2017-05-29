@@ -1,4 +1,4 @@
-Note: For all below, step names can have spaces in and be any case (as long as you're consistent) in using that in the update cycle, it will all work. Many will chose one-character codes for the step names and expand them on the browser side.
+Note: For all below, step names can have spaces in and be any case (as long as you're consistent) in using that in the update cycle, it will all work. Many will chose one-character or numerical codes for the step names and expand them on the browser side.
 
 ## A radiator that anyone anywhere with the URL can see
 
