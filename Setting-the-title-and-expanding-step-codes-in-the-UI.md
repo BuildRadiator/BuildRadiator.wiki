@@ -1,4 +1,4 @@
-## The Server side doesn't know the "name" of your radiator
+## The server side doesn't know the "name" of your radiator
 
 That's handled in the browser exclusively. Compare https://buildradiator.org/r#ueeusvcipmtsb755uq/Goldman_Sachs_Top_Secret_Quantum_Sniping_Automatic_Trader to
 https://buildradiator.org/r#ueeusvcipmtsb755uq/These_Are_Not_The_Droids_You_Are_Looking_For.
@@ -15,7 +15,7 @@ The title of the radiator is to the right of the radiator code, separated by a /
 
 ![](https://cloud.githubusercontent.com/assets/82182/26556647/c30f1d60-4469-11e7-8aeb-0d7a906213c9.png)
 
-## The Server side doesn't (necessarily) know the "step names" of your radiator
+## The server side doesn't (necessarily) know the "step names" of your radiator
 
 Again that is handled in the browser exclusively. Compare https://buildradiator.org/r#ueeusvcipmtsb755uq/Goldman_Sachs_Top_Secret_Quantum_Sniping_Automatic_Trader to
 https://buildradiator.org/r#ueeusvcipmtsb755uq/These_Are_Not_The_Droids_You_Are_Looking_For.
