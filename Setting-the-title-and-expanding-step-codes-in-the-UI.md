@@ -1,3 +1,6 @@
+A key security concept here is that the bits or the URL to the right of the `#`
+are not sent to the web server from the browser, when the page is loaded via HTTP's GET. Read about that [here](https://blog.httpwatch.com/2011/03/01/6-things-you-should-know-about-fragment-urls/) if you like.
+
 ## The server side doesn't know the "name" of your radiator
 
 That's handled in the browser exclusively. Compare https://buildradiator.org/r#ueeusvcipmtsb755uq/Goldman_Sachs_Top_Secret_Quantum_Sniping_Automatic_Trader to
@@ -7,11 +10,8 @@ https://buildradiator.org/r#ueeusvcipmtsb755uq/These_Are_Not_The_Droids_You_Are_
 
 The title of a radiator on buildradiator.org server can be set in the URL of the page.
 
-This is achieved
-in the URL of the build radiator. Specifically, the bits to the right of the '#' which
-are not sent to the web server when the page is loaded via HTTP's GET.
-
-The title of the radiator is to the right of the radiator code, separated by a / char:
+This is achieved in the URL of the build radiator. The title of the radiator is to the right of the 
+radiator code, separated by a / char:
 
 ![](https://cloud.githubusercontent.com/assets/82182/26556647/c30f1d60-4469-11e7-8aeb-0d7a906213c9.png)
 
