@@ -33,7 +33,9 @@ is not sent to the web server when the page is loaded via HTTP's GET.
 e.g. http://buildradiator.org/r#sadfasdfasdfasdf/Page_Title/1/Compile/2/Unit_Tests/3/Zip (don't click that)
 
 The steps: 1 is Compile, 2 is Unit Test, and 3 is Zip. 1, 2 and 3 could have been
-C, UT and Z, if you had created the radiator that way. It is up to you how obscure you want to make it.
+C, U and Z, if you had created the radiator that way. It is up to you how obscure you want to make it.
+
+![](https://cloud.githubusercontent.com/assets/82182/26558754/25928418-4479-11e7-8bbd-2970dddde4da.png)
 
 There is also room for fun here:
 
