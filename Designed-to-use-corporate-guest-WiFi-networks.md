@@ -1,4 +1,4 @@
-The buildradiator.org service is designed to hold build results in the public internet (securely*) and make them available to screens in a company's guest WiFi. Here is a simpified view of TCP/IP landscape and allows access routes (no line means a firewall of sorts).
+The buildradiator.org service is designed to hold build results in the public internet (securely[1]) and make them available to screens in a company's guest WiFi. Here is a simpified view of TCP/IP landscape and allows access routes (no line means a firewall of sorts).
 
 Devices in the guest Wifi can't "see" the corporate CI infrastructure:
 
@@ -8,4 +8,4 @@ The idea is that hardware logged into the guest WiFi is not going to have a corp
 
 As the Continuous Integration infrastructure can also see the internet (although some companies will whitelist addresses there too), there is now the potential for buildradiator.org to hold the build results in summary form.
 
-* Securely: read about that claim here
+[1] Securely: read about that claim [here](Security).
