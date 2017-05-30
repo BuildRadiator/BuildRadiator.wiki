@@ -6,10 +6,12 @@ Samsung have a "Smart Hub" mini operating system that some of their TVs have. Th
 
 With a Smart TV as the choice for your radiator, there are no attachments to the HDMI port. Nothing to missing (somehow), though you should keep the remote control safe somewhere.  Also, as you enter the WiFi password, you'll be happy that it it cannot be seen after its entry.
  
-## Amazon FireTV Stick
+## Amazon FireTV Stick, Chromecasts, etc 
 
 TODO
 
 ## AppleTV
+
+The Apple TV does not come with a browser, but you could [legally hack yours to get one on it](https://www.cnet.com/how-to/how-to-browse-the-web-on-apple-tv/). 
 
 
