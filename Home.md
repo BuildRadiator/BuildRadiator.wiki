@@ -1,4 +1,4 @@
-Using 'Build Radiator' requires you to 
+Using 'Build Radiator' requires you to: 
 
 1. first [create a radiator](Creating-a-radiator) for your CI job.
 
