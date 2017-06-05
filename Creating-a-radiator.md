@@ -23,3 +23,5 @@ $ curl -X POST -F 'stepNames=<FirstStep>,<SecondStep>,<etc>' \
 If you are mounting your SmartTV or FireStick in the guest Wi-Fi network, you will to first work out what the egress IP addresses that network uses. Google for 'what is my IP address' on each TV. You'll also need to know the the egress IP addresses of the nodes in the CI infrastructure that would update builds and steps. The radiator, on creation, will be locked to those IP addresses. Assuming you specified them with the `-F` param above.
 
 You can't change the egress IP addresses after the creation of the radiator - just create a new radiator.
+
+Don't worry you can [change the restricted IP addresses later](Changing-the-restricted-IP-addresses-after-creation) too. 
