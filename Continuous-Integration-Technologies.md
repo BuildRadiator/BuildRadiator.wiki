@@ -1,4 +1,4 @@
-# Circle CI
+# Circle CI Service
 
 You have to edit your `circle.yml` file. 
 
