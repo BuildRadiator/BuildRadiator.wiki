@@ -12,4 +12,4 @@ There's no way to list the code of the radiators.
 
 ## Updates can only happen if a secret is passed up
 
-There's a nine char and digit secret that the CI job must pass to BuildRadiator.org when posting build/step updates.
+There's a nine char and digit secret that the CI job must pass to BuildRadiator.org when posting build/step updates.  This is only created at radiator creation time.
