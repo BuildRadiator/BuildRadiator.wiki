@@ -13,3 +13,16 @@ There's no way to list the code of the radiators.
 ## Updates can only happen if a secret is passed up
 
 There's a nine char and digit secret that the CI job must pass to BuildRadiator.org when posting build/step updates.  This is only created at radiator creation time.
+
+## HTTPS only
+
+The BuildRadiator.org site is not listening on HTTP, only HTTPS.
+
+## Radiator's name is client side only
+
+The Radiator's name is right of the `#` in the URL which is not passed to the server (HTTP's rules).
+
+## Step names can be obscure in storage
+
+You can store `1`, `2`, `3` on the server side as step IDs and on the client map those to `Compile`, `Test`, `Deploy`. Those step name mappings are to the right of the `#` in the URL which is not passed to the server (HTTP's rules).
+
