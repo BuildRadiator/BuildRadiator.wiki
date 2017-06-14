@@ -9,3 +9,7 @@ Each radiator is created with a random 18 chars and digits code:
 `https://buildradiator.org/r# bv5bp39e4hg61cm580 /Build_Radiator_DotOrg_Master`
 
 There's no way to list the code of the radiators.
+
+## Updates can only happen if a secret is passed up
+
+There's a nine char and digit secret that the CI job must pass to BuildRadiator.org when posting build/step updates.
